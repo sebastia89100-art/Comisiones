@@ -1,0 +1,73 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Comission Yunami</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('../../content/images/prueba 2.jpg');
+            background-size: cover;
+            background-position: center; /* Centra la imagen */
+            background-repeat: no-repeat;
+            font-family: 'Pacifico', cursive;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: pink;
+        }
+
+        .container {
+            width: 70%;
+            height: 100%;
+            display: flex;
+            flex-direction: column; /* botones uno debajo del otro */
+            justify-content: center; /* centrados verticalmente */
+            align-items: flex-end; /* ← ALINEADOS A LA DERECHA */
+            padding-right: 40px; /* distancia del borde derecho */
+        }
+
+        .btn {
+            width: 600px; /* ancho del botón */
+            padding: 50px;
+            margin: 20px 0; /* separación vertical entre botones */
+            background: #5d03df; /* azul */
+            border-radius: 50px;
+            color: white;
+            font-size: 30px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+            .btn:hover {
+                background: #5d03df;
+            }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+       
+
+        <button class="btn" onclick="location.href='@Url.Action("Redes", "Home")'">
+            Redes sociales
+        </button>
+
+        <button class="btn" onclick="location.href='@Url.Action("Arte", "Home")'">
+            Tabla de precios
+        </button>
+    </div>
+</body>
+</html>
+
